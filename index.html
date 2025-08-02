@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Sneha ❤️</title>
+    
+    <style>
+        /* Google Fonts for a romantic feel */
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap');
+
+        /* --- Basic Setup & Variables --- */
+        :root {
+            --primary-color: #ff74a4; /* Main Pink */
+            --secondary-color: #9f6ea3; /* Muted Purple */
+            --background-color: #fff0f5; /* Lavender Blush */
+            --text-color: #333;
+            --light-text-color: #fff;
+            --heart-color: #ff4757;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden; /* Prevents horizontal scroll */
+        }
+
+        /* --- Falling Hearts Animation --- */
+        .heart {
+            position: fixed;
+            font-size: 1.5rem;
+            top: -5vh;
+            transform: translateY(0);
+            animation: fall 5s linear infinite;
+            color: var(--heart-color);
+            z-index: -1; /* Puts hearts behind content */
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(105vh);
+            }
+        }
+
+        /* --- General Styling --- */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        h1, h2 {
+            font-family: 'Pacifico', cursive;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* --- Header Section --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(255, 240, 245, 0.8), rgba(255, 240, 245, 0.8)), url('https://www.transparenttextures.com/patterns/lovely-grit.png');
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+        
+        /* --- Reasons Section --- */
+        .reasons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .reason-card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .reason-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(159, 110, 163, 0.3);
+        }
+
+        .reason-card .icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        /* --- Photo Gallery --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 5px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* --- Message & Surprise Section --- */
+        .message-box {
+            background: white;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .surprise-button {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            margin-top: 1rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .surprise-button:hover {
+            background: var(--secondary-color);
+            transform: scale(1.05);
+        }
+        
+        /* --- Footer --- */
+        footer {
+            margin-top: 4rem;
+            padding: 2rem;
+            color: var(--secondary-color);
+            font-family: 'Pacifico', cursive;
+            font-size: 1.5rem;
+        }
+        
+        /* --- Media Queries for Responsiveness --- */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            h2 {
+                font-size: 2rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            .gallery-img {
+                height: 250px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="heart-container"></div>
+
+    <header class="hero">
+        <div class="container">
+            <h1>My Dearest Sneha,</h1>
+            <p>I know I'm a day late, and I'm so sorry I forgot to wish you yesterday. There's no excuse, but I wanted to do something a little special to show you how much you mean to me.</p>
+            <p>Happy Belated International Girlfriend Day to the most amazing person I know. ❤️</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="reasons" class="container">
+            <h2>A Few Reasons Why You're Incredible...</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="icon">😊</div>
+                    <h3>Your Smile</h3>
+                    <p>The way your smile lights up the entire room is my favorite sight in the world.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="icon">😂</div>
+                    <h3>Your Laugh</h3>
+                    <p>Your laugh is the most contagious and beautiful sound I've ever heard.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="icon">💖</div>
+                    <h3>Your Kind Heart</h3>
+                    <p>You have a boundless capacity for kindness, and you inspire me to be a better person.</p>
+                </div>
+                 <div class="reason-card">
+                    <div class="icon">✨</div>
+                    <h3>The Way You Care</h3>
+                    <p>You make me feel so loved and supported in everything I do. Thank you for being you.</p>
+                </div>
+                 <div class="reason-card">
+                    <div class="icon">🤗</div>
+                    <h3>Your Hugs</h3>
+                    <p>Nothing feels safer or more comforting than being in your arms.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="container">
+            <h2>Our coolest photo</h2>
+          
+            <div class="gallery-grid">
+                <img src="dummy img.jpeg" alt="" class="gallery-img">
+                <!-- <img src="https://picsum.photos/400/500?random=1" alt="A lovely memory with Sneha" class="gallery-img">
+                <img src="https://picsum.photos/400/500?random=2" alt="A lovely memory with Sneha" class="gallery-img">
+                <img src="https://picsum.photos/400/500?random=3" alt="A lovely memory with Sneha" class="gallery-img">
+                <img src="https://picsum.photos/400/500?random=4" alt="A lovely memory with Sneha" class="gallery-img">
+                <img src="https://picsum.photos/400/500?random=5" alt="A lovely memory with Sneha" class="gallery-img">
+                <img src="https://picsum.photos/400/500?random=6" alt="A lovely memory with Sneha" class="gallery-img"> -->
+
+            </div>
+        </section>
+
+        <section id="message" class="container">
+            <div class="message-box">
+                <h2>A Message From My Heart</h2>    
+                <p>
+                    I didn’t forget International Girlfriend Day — I actually had a little plan for you, but work got in the way and I couldn’t pull it off. I’m really sorry for that. You’re always in my heart, and I’ll make it up to you.💖
+                </p>
+               
+                
+                <button class="surprise-button" onclick="alert(' I love you bae! ❤️')">I Have a Surprise For You...</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Forever and always, Handsome Hunk (vikrant) </p>
+        </div>
+    </footer>
+
+    <script>
+        // --- JavaScript for Falling Hearts ---
+        // You don't need to edit this part. It just works!
+        document.addEventListener('DOMContentLoaded', () => {
+            const heartContainer = document.body;
+            const createHeart = () => {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = '❤️';
+                
+                // Style the heart
+                heart.style.left = `${Math.random() * 100}vw`;
+                heart.style.animationDuration = `${Math.random() * 2 + 3}s`; // 3 to 5 seconds
+                
+                heartContainer.appendChild(heart);
+                
+                // Remove the heart after it falls
+                setTimeout(() => {
+                    heart.remove();
+                }, 5000);
+            };
+
+            // Create a new heart every 300ms
+            setInterval(createHeart, 300);
+        });
+    </script>
+
+</body>
+</html>
